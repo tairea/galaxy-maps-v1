@@ -675,7 +675,7 @@ export default {
       this.uiMessage = "";
       // this.coords.x = node.x;
       // this.coords.y = node.y;
-      this.currentNode = node;
+      this.currentNode = { ...node, label: "", color: "#69a1e2" };
       this.dialogTitle = "add new node";
       this.dialogDescription = "add a new system to this galaxy";
       this.dialog = true;

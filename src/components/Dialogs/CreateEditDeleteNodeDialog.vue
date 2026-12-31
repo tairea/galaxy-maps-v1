@@ -27,7 +27,6 @@
               :light="!dark"
               color="missionAccent"
               v-model="currentNode.label"
-              :autofocus="!editing"
               label="Node title"
               placeholder="Enter name of this node"
             ></v-text-field>
@@ -313,10 +312,6 @@ export default {
       this.$vuetify.theme.themes.dark.primary = "#fff";
     } else {
       this.$vuetify.theme.themes.dark.primary = "#000";
-    }
-    if (!this.editing) {
-      this.currentNode.label = "";
-      this.currentNode.color = "#69a1e2";
     }
     if (this.editing) {
       this.prerequisites = this.currentNode.prerequisites?.length;
