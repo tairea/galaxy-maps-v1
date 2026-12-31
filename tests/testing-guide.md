@@ -11,6 +11,7 @@ User actions we want to test:
   - [ ] can create
   - [ ] it loads correctly
   - [ ] can add a new node called “A”
+    - [ ] Type “A” into the blank Node title immediately, move to Size, and wait a few seconds. The title stays “A” and focus stays on Size.
   - [ ] can add a new node called “B” that has a different (larger) size, and has prerequisite “A”
   - [ ] can add a new node called "C" that has an image, and a prerequisite of "A"
   - [ ] can add a new node called "D" that has a prerequisite of "C"
